@@ -1,0 +1,58 @@
+{
+  "name": "@phoenixaihub/patch-flow",
+  "version": "1.0.0",
+  "description": "Vulnerability triage automation for OSS maintainers — deduplicate, reclassify, and prioritize AI-discovered vulnerability reports",
+  "type": "module",
+  "bin": {
+    "patch-flow": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vulnerability",
+    "security",
+    "triage",
+    "deduplication",
+    "patch",
+    "sarif",
+    "oss",
+    "maintainer",
+    "scanner",
+    "cve"
+  ],
+  "author": "Phoenix Assistant <phoenixai.hub@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/patch-flow.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
